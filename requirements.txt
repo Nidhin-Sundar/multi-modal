@@ -1,0 +1,5 @@
+groq==0.30.0  # Groq API client for fast inference
+pillow # Python Imaging Library for image processing
+python-dotenv # Loads environment variables from a .env file into the environment
+streamlit
+markdown
